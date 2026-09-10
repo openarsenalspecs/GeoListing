@@ -1,6 +1,8 @@
 # GeoListing
+**Open Semantic Infrastructure for Real Estate**
+- HTML Mirror:  [https://roxanneardary.com/geolisting-specification/](https://roxanneardary.com/geolisting-specification/)  
 
-### Open Semantic Infrastructure for Real Estate
+---
 
 GeoListing is an AGPL 3.0+ licensed modular AI platform for real estate marketing, listing intelligence, compliance automation, SEO optimization, semantic search enrichment, and LLM-ready property discovery.
 
